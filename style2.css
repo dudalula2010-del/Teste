@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    padding: 30px;
+    justify-content: center;
+}
+
+form{
+    background-color: #DB953A;
+    height: 400px;
+    width: 500px;
+}
+
+ form input[type="submit"]{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFCB86;
+    height: 50px;
+    width: 60px;
+}
